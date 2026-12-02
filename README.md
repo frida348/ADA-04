@@ -126,4 +126,3 @@ Contribución — La IA detectó que paginar antes de autorizar puede revelar re
 Decisión para revisión de la estudiante — Aplicar visibilidad antes de paginar y tratar la búsqueda por correo como permiso explícito. Someter a aprobación la posibilidad de inferir asociaciones mediante ese permiso. Reemplazar el tiempo aislado por percentil, volumen y concurrencia provisionales. Añadir verificación de teclado y separar estados de error y cero resultados.
 Impacto — A01–A03, A11–A13, A15–A16, FR-07 a FR-10, NFR-01 a NFR-04 y AC-04 a AC-08.
 
-La revisión y las decisiones anteriores fueron redactadas con Codex. La validación crítica personal de la estudiante y la aprobación del Product Owner quedan pendientes.
